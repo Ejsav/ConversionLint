@@ -1,0 +1,18 @@
+name: ConversionLint
+description: Conversion quality scanner for websites
+inputs:
+  url:
+    required: true
+    description: URL to scan
+  fail-under:
+    required: false
+    default: '0'
+  max-pages:
+    required: false
+    default: '1'
+  output:
+    required: false
+    default: conversionlint-report.md
+runs:
+  using: node20
+  main: dist/action/action.js
